@@ -1,0 +1,402 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+main {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: black;
+    opacity: 0.83;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 15px;
+}
+
+.start {
+    color: white;
+}
+
+.first img {
+    border-radius: 2%;
+}
+
+ul {
+    list-style-type: none;
+    color: white;
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+
+ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.get_started {
+    padding: 15px 30px;
+    font-size: large;
+    border-radius: 10px;
+    background-color: indigo;
+    color: white;
+}
+
+.get_started:hover {
+    background-color: rgb(42, 1, 72);
+    cursor: pointer;
+}
+
+.learn_more:hover {
+    background-color: rgb(150, 72, 99);
+    cursor: pointer;
+}
+
+.learn_more {
+    padding: 15px 30px;
+    font-size: large;
+    border-radius: 10px;
+    background-color: palevioletred;
+    color: white;
+}
+
+.first {
+    background-color: black;
+    opacity: 0.83;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 100px;
+}
+
+.second {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 100px;
+    gap: 40px;
+}
+
+.third {
+    background-color: pink;
+    padding: 20px;
+
+}
+
+.fourth {
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.fifth {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    ;
+    padding: 20px 100px;
+    width: 100%;
+}
+
+.templates {
+    gap: 10px;
+    flex-direction: column;
+}
+
+.working {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-right: 300px;
+    padding-left: 300px;
+    text-align: center;
+}
+
+.from {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: xx-large;
+}
+
+h1 {
+    color: white;
+    font: 1em sans-serif;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.first p {
+    color: white;
+    opacity: 0.5;
+}
+
+.first img {
+    background-color: aliceblue;
+}
+
+.new_product {
+    background-color: blueviolet;
+    padding: 10px 450px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.fifth h2 {
+    color: white;
+    font: 1em sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    white-space: nowrap;
+}
+
+.fifth p {
+    color: white;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.second h2 {
+    display: flex;
+    font-size: xx-large
+}
+
+.card {
+    background-color: black;
+    opacity: 0.83;
+    width: 300px;
+    height: 450px;
+    border-radius: 8px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.fourth p {
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+}
+
+.card img {
+    border-radius: 8px;
+    width: 300px;
+    height: 175px;
+}
+
+.fifth .new_product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 90px;
+    gap: 200px;
+
+}
+
+footer {
+    background-color: black;
+    opacity: 0.83;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+
+.email {
+    display: flex;
+    flex-direction: row;
+}
+
+.card_about {
+    padding: 10px 10px;
+    color: white;
+}
+
+.fifth .new_product .privacy .sign_up {
+    background-color: blueviolet;
+    color: white;
+    padding: 10px 70px;
+    display: flex;
+    border-bottom-right-radius: 8px;
+    border-top-right-radius: 8px;
+    width: 10px;
+    text-wrap: nowrap;
+}
+
+.fifth .new_product .privacy .sign_up :hover {
+    background-color: rgb(42, 1, 72);
+    cursor: pointer;
+}
+
+.fifth .new_product .privacy {
+    display: flex;
+    flex-direction: column;
+}
+
+.fifth .new_product .privacy .email {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+.fifth .new_product .privacy .email .email_button {
+    display: flex;
+    flex-direction: row;
+    width: 300px;
+}
+
+.fifth .new_product .privacy .email .email_button .text {
+    display: flex;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.second h2 {
+    font: 1em sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.third h2 {
+    font-style: italic;
+}
+
+.card_about button {
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+.card_about button:hover {
+    background-color: rgb(51, 2, 87);
+    cursor: pointer;
+}
+
+.card_about h3 {
+    padding-top: 10px;
+    font: 1em sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card_about p {
+    padding-top: 15px;
+    font-size: 18px;
+}
+
+.working_img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.working_img img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+
+.user_img img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+
+.working_text {
+    margin-top: 15px;
+    margin-left: 15px;
+    font-size: 18px;
+    font: 1em sans-serif;
+    color: black;
+    font-weight: bolder;
+}
+
+.featured {
+    width: 50%;
+    height: 50%;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.featured i {
+    font-size: 50px;
+    color: pink;
+}
+
+.featured {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 40px;
+}
+
+.second .featured .icon {
+    width: calc(50%-15px);
+    text-align: center;
+}
+
+.email_button {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.card_footer {
+    display: flex;
+    flex-direction: row;
+    padding-inline-start: 10px;
+}
+
+.card_about .card_footer .user_info .name {
+    font: 1em sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}
+
+.card_about .card_footer .user_info {
+    margin: 0;
+    padding: 0px;
+    line-height: 1px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    justify-content: center;
+
+}
+
+.card_about .card_footer .user_info .date {
+    font: 1em sans-serif;
+    font-size: 14px;
+    color: gray;
+    display: flex;
+    justify-content: center;
+}
+
+.fifth .new_product .products {
+    weight: 100px;
+    ;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
